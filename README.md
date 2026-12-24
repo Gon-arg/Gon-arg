@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Técnico en Programación (UTN), estudiando Ciencia de Datos e IA.<br>Busco mi primera experiencia como desarrollador.
 
 
